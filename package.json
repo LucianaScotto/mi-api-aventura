@@ -1,0 +1,27 @@
+{
+  "name": "mi-api-aventura",
+  "version": "1.0.0",
+  "description": "API REST del Módulo 7 con Express, MongoDB Atlas, JWT y Swagger",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LucianaScotto/mi-api-final.git"
+  },
+  "keywords": [
+    "api",
+    "express",
+    "nodejs",
+    "mongodb",
+    "jwt",
+    "swagger"
+  ],
+  "author": "Luciana Scotto",
+  "license": "ISC"
+}
