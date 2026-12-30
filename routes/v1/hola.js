@@ -3,8 +3,8 @@ const router = express.Router();
 
 router.get('/', (req, res) => {
   res.status(200).json({
-    mensaje: "¡Bienvenido a la versión 1 de nuestra API!",
+    mensaje: "¡API actualizada y mejorada!",
   });
 });
 
-module.exports = router;
+module.exports = router; 
